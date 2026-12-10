@@ -80,6 +80,14 @@ Os projetos abaixo transformam desafios comuns em demonstrações públicas veri
 
 **Transição —** O projeto demonstra como estruturar decisões técnicas de forma verificável e cria uma base para comparar alternativas arquiteturais.
 
+## Pacotes publicados no pub.dev
+
+- [ft_cli](https://pub.dev/packages/ft_cli) · [Código-fonte](https://github.com/jheimes-silveira/ft_cli)
+- [nuvemshop_api](https://pub.dev/packages/nuvemshop_api) · [Código-fonte](https://github.com/jheimes-silveira/nuvemshop_api)
+- [schema_build](https://pub.dev/packages/schema_build) · [Código-fonte](https://github.com/jheimes-silveira/schema_build)
+- [storybook_ds](https://pub.dev/packages/storybook_ds) · [Código-fonte](https://github.com/jheimes-silveira/storybook_ds)
+- [trama_ui](https://pub.dev/packages/trama_ui) · [Código-fonte](https://github.com/jheimes-silveira/trama_ui)
+
 ## Projetos complementares
 
 - [flutter_rag_context_ai](https://github.com/jheimes-silveira/flutter_rag_context_ai) — exploração de RAG e inteligência artificial em Flutter
