@@ -32,6 +32,17 @@ Experiência em liderança técnica, mentoria, CI/CD, testes automatizados e int
 
 Os projetos abaixo transformam desafios comuns em demonstrações públicas verificáveis. Cada situação descreve um problema representativo que a solução ajuda a resolver, sem atribuir a projetos open source entregas ou métricas corporativas não realizadas.
 
+### [trama_ui — Interface modular para Flutter](https://github.com/jheimes-silveira/trama_ui)
+
+**Situação —** Aplicações podem exigir interfaces consistentes, reutilizáveis e fáceis de evoluir, mesmo quando possuem jornadas diferentes e equipes independentes.
+
+**Ação —** Desenvolvi o `trama_ui`, publicado no pub.dev, como uma biblioteca Flutter voltada à criação e composição de interfaces modulares.
+
+**Transição —** O projeto demonstra a aplicação prática de componentes reutilizáveis e pode servir como base para padronização visual, integração com Design Systems e aceleração da entrega de telas.
+
+- [Pacote no pub.dev](https://pub.dev/packages/trama_ui)
+- [Código-fonte no GitHub](https://github.com/jheimes-silveira/trama_ui)
+
 ### [to_do — Observabilidade com OpenTelemetry e Datadog](https://github.com/jheimes-silveira/to_do)
 
 **Situação —** Aplicações mobile podem gerar logs sem contexto, dificultando a identificação da operação, da tela e da causa de uma falha em produção.
@@ -48,6 +59,9 @@ Os projetos abaixo transformam desafios comuns em demonstrações públicas veri
 
 **Transição —** A solução demonstra como SDUI pode acelerar a evolução de interfaces e facilitar mudanças controladas por configuração. O projeto serve como referência para discutir versionamento, fallback, validação e evolução segura de contratos.
 
+- [Pacote no pub.dev](https://pub.dev/packages/schema_build)
+- [Código-fonte no GitHub](https://github.com/jheimes-silveira/schema_build)
+
 ### [storybook_ds — Design System](https://github.com/jheimes-silveira/storybook_ds)
 
 **Situação —** Múltiplos times podem implementar a mesma interface de formas diferentes, gerando inconsistências visuais e retrabalho.
@@ -56,6 +70,9 @@ Os projetos abaixo transformam desafios comuns em demonstrações públicas veri
 
 **Transição —** O repositório oferece uma base para padronização visual, documentação de componentes e reutilização entre funcionalidades ou squads.
 
+- [Pacote no pub.dev](https://pub.dev/packages/storybook_ds)
+- [Código-fonte no GitHub](https://github.com/jheimes-silveira/storybook_ds)
+
 ### [ft_cli — Automação de desenvolvimento](https://github.com/jheimes-silveira/ft_cli)
 
 **Situação —** A criação manual de estruturas repetitivas pode aumentar o tempo de desenvolvimento e favorecer inconsistências arquiteturais.
@@ -63,6 +80,9 @@ Os projetos abaixo transformam desafios comuns em demonstrações públicas veri
 **Ação —** Desenvolvi uma CLI para auxiliar na geração de código e na aplicação de padrões do ecossistema Flutter.
 
 **Transição —** A ferramenta demonstra como automatizar tarefas recorrentes e elevar a consistência dos projetos, reduzindo a dependência de conhecimento tácito da equipe.
+
+- [Pacote no pub.dev](https://pub.dev/packages/ft_cli)
+- [Código-fonte no GitHub](https://github.com/jheimes-silveira/ft_cli)
 
 ### [flutter_micro_frontend — Modularização](https://github.com/jheimes-silveira/flutter_micro_frontend)
 
