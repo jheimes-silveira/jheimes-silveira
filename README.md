@@ -2,9 +2,9 @@
 
 # Jheime Silveira
 
-### Senior Flutter Engineer · Mobile Software Architect
+### Senior Flutter Engineer | Mobile Software Architect
 
-**Flutter & Dart · Arquitetura Mobile · Observabilidade · OpenTelemetry + Datadog**
+**Flutter & Dart · Arquitetura Mobile · Server-Driven UI · Observabilidade**
 
 [LinkedIn](https://www.linkedin.com/in/jheimesflutter) · [E-mail](mailto:jheimes.silveira@gmail.com) · Uberlândia, MG — Brasil
 
@@ -14,62 +14,89 @@
 
 ## Sobre mim
 
-Engenheiro de software mobile com mais de 10 anos de experiência em desenvolvimento e mais de 8 anos trabalhando com Flutter. Atuo na arquitetura, evolução e entrega de aplicações mobile, com foco em **modularização, observabilidade, qualidade, estabilidade e experiência do usuário**.
+Engenheiro de Software Mobile com mais de 10 anos de experiência e mais de 8 anos atuando com Flutter/Dart em aplicações financeiras e corporativas de alta disponibilidade. Especialista em arquitetura modular, Clean Architecture, Server-Driven UI, Design Systems e observabilidade.
 
-Tenho experiência em produtos financeiros e corporativos, liderança técnica e desenvolvimento de soluções reutilizáveis. Minha base em Flutter e Dart é complementada por experiência com Android nativo (Kotlin/Java) e integrações iOS.
+Experiência em liderança técnica, mentoria, CI/CD, testes automatizados e integração com Android e iOS. Também atuo na padronização de decisões técnicas e na evolução de plataformas mobile escaláveis, priorizando estabilidade, performance e produtividade das equipes.
 
 ## Especialidades
 
 - **Flutter e Dart:** aplicações Android e iOS, integração com código nativo e performance
-- **Arquitetura:** Clean Architecture, SOLID, MVVM, modularização e monorepo/multirepo
-- **Observabilidade mobile:** instrumentação com OpenTelemetry, traces, métricas e logs correlacionados
-- **Datadog e OpenTelemetry Collector:** OTLP, pipelines de telemetria, conceitos de APM e arquitetura segura para exportação
-- **SDUI:** interfaces configuráveis e evolução de jornadas sem depender de releases frequentes do app
-- **Design Systems:** componentes reutilizáveis, tokens e padronização de interfaces
-- **Testes automatizados:** testes unitários, de widget e de integração; BDD e Mocktail
-- **CI/CD e publicação mobile:** GitHub Actions e Fastlane para automação de pipelines e publicação nas lojas
-- **Observabilidade em produção:** experiência com Datadog, Firebase Crashlytics e Sentry
+- **Arquitetura mobile:** Clean Architecture, SOLID, MVVM, modularização e monorepo/multirepo
+- **Server-Driven UI:** construção de interfaces configuráveis e evolução de jornadas sem releases frequentes
+- **Design Systems:** componentes reutilizáveis, design tokens e padronização de interfaces
+- **Observabilidade:** traces, métricas, logs correlacionados, OpenTelemetry e Datadog
+- **Qualidade e entrega:** testes unitários, de widget e integração, BDD, Mocktail, GitHub Actions e Fastlane
+- **Liderança técnica:** padrões arquiteturais, code review, mentoria e alinhamento entre engenharia e produto
 
-## Projetos em destaque
+## Projetos em destaque e casos reais de aplicação
 
-### [to_do — Observabilidade Flutter com OpenTelemetry e Datadog](https://github.com/jheimes-silveira/to_do)
-Aplicativo Flutter de gerenciamento de tarefas usado como **laboratório prático de observabilidade mobile**. O domínio simples ajuda a demonstrar instrumentação com traces, métricas e logs correlacionados sem misturar o exemplo com regras de negócio complexas.
+Os projetos abaixo transformam desafios comuns em demonstrações públicas verificáveis. Cada situação descreve um problema representativo que a solução ajuda a resolver, sem atribuir a projetos open source entregas ou métricas corporativas não realizadas.
 
-- Implementação didática de conceitos OpenTelemetry e exportação em formato OTLP
-- Correlação de traces e logs com `TraceID` e `SpanID`, além de propagação de contexto W3C
-- Exemplos de métricas, controle de cardinalidade e boas práticas de segurança mobile
-- Documentação de pipeline com OpenTelemetry Collector e integração conceitual com Datadog
-- Testes automatizados para validar os princípios apresentados
+### [to_do — Observabilidade com OpenTelemetry e Datadog](https://github.com/jheimes-silveira/to_do)
 
-**Nota sobre o escopo:** o Collector e o exportador Datadog do exemplo local são simulados por mocks. O repositório documenta uma configuração de referência para Collector/Datadog, mas não representa um envio de telemetria de produção para uma conta Datadog ativa.
+**Situação —** Aplicações mobile podem gerar logs sem contexto, dificultando a identificação da operação, da tela e da causa de uma falha em produção.
 
-### [schema_build](https://github.com/jheimes-silveira/schema_build)
-Engine e builder de **Server-Driven UI para Flutter**, com layouts definidos por JSON. Projeto voltado à criação e atualização de interfaces dinâmicas.
+**Ação —** Desenvolvi um laboratório Flutter que correlaciona traces, logs e métricas. O projeto demonstra `TraceID`, `SpanID`, atributos de recurso, propagação W3C Trace Context, exportação OTLP, controle de cardinalidade e conceitos de pipeline com OpenTelemetry Collector e Datadog.
 
-### [storybook_ds](https://github.com/jheimes-silveira/storybook_ds)
-Projeto relacionado a **Design Systems e componentes Flutter**, com foco em visualizar e documentar componentes reutilizáveis.
+**Transição —** A telemetria fica vinculada a uma jornada completa, criando uma base técnica para investigação de incidentes, análise de latência e diagnóstico automatizado. O Collector e o exportador Datadog são simulados localmente por mocks, documentando uma arquitetura segura sem representar uma conta ou telemetria ativa em produção.
 
-### [ft_cli](https://github.com/jheimes-silveira/ft_cli)
-CLI para apoiar a geração de código e facilitar tarefas de desenvolvimento Flutter.
+### [schema_build — Server-Driven UI](https://github.com/jheimes-silveira/schema_build)
 
-### [flutter_micro_frontend](https://github.com/jheimes-silveira/flutter_micro_frontend)
-Exemplo de arquitetura mobile com microfrontends, explorando abordagens monolito, monorepo e multirepo.
+**Situação —** Empresas que precisam atualizar jornadas, componentes ou mensagens com frequência podem depender de ciclos completos de build e publicação nas lojas.
 
-### [architecture_proposal](https://github.com/jheimes-silveira/architecture_proposal)
-Proposta de arquitetura para aplicações Flutter, com foco em organização e decisões técnicas.
+**Ação —** Desenvolvi uma engine Flutter capaz de criar e atualizar layouts por JSON, separando a descrição da interface da implementação dos componentes.
 
-### [flutter_rag_context_ai](https://github.com/jheimes-silveira/flutter_rag_context_ai)
-Experimento que une Flutter e conceitos de RAG e inteligência artificial.
+**Transição —** A solução demonstra como SDUI pode acelerar a evolução de interfaces e facilitar mudanças controladas por configuração. O projeto serve como referência para discutir versionamento, fallback, validação e evolução segura de contratos.
 
-> Os projetos são apresentados como trabalho público e demonstrações técnicas. Experiências profissionais em produtos proprietários não incluem código ou informações confidenciais.
+### [storybook_ds — Design System](https://github.com/jheimes-silveira/storybook_ds)
+
+**Situação —** Múltiplos times podem implementar a mesma interface de formas diferentes, gerando inconsistências visuais e retrabalho.
+
+**Ação —** Organizei um projeto para catalogar componentes Flutter e demonstrar seu uso em um ambiente próximo ao Storybook.
+
+**Transição —** O repositório oferece uma base para padronização visual, documentação de componentes e reutilização entre funcionalidades ou squads.
+
+### [ft_cli — Automação de desenvolvimento](https://github.com/jheimes-silveira/ft_cli)
+
+**Situação —** A criação manual de estruturas repetitivas pode aumentar o tempo de desenvolvimento e favorecer inconsistências arquiteturais.
+
+**Ação —** Desenvolvi uma CLI para auxiliar na geração de código e na aplicação de padrões do ecossistema Flutter.
+
+**Transição —** A ferramenta demonstra como automatizar tarefas recorrentes e elevar a consistência dos projetos, reduzindo a dependência de conhecimento tácito da equipe.
+
+### [flutter_micro_frontend — Modularização](https://github.com/jheimes-silveira/flutter_micro_frontend)
+
+**Situação —** Aplicações crescentes podem concentrar regras, navegação e dependências em módulos acoplados.
+
+**Ação —** Criei uma proposta para explorar monorepo, multirepo e microfrontends em Flutter.
+
+**Transição —** O repositório serve como referência para avaliar limites de módulos, contratos entre equipes e estratégias de composição antes da adoção em sistemas reais.
+
+### [architecture_proposal — Arquitetura Flutter](https://github.com/jheimes-silveira/architecture_proposal)
+
+**Situação —** Projetos Flutter podem perder previsibilidade quando responsabilidades da apresentação, domínio e dados são distribuídas sem regras claras.
+
+**Ação —** Organizei uma proposta de arquitetura baseada em Clean Architecture, separação de responsabilidades e princípios SOLID.
+
+**Transição —** O projeto demonstra como estruturar decisões técnicas de forma verificável e cria uma base para comparar alternativas arquiteturais.
+
+## Projetos complementares
+
+- [flutter_rag_context_ai](https://github.com/jheimes-silveira/flutter_rag_context_ai) — exploração de RAG e inteligência artificial em Flutter
+- [android-library-filterview](https://github.com/jheimes-silveira/android-library-filterview) — biblioteca Android para filtros em listas
+- [mvvm-architecture-example](https://github.com/jheimes-silveira/mvvm-architecture-example) — exemplo prático de arquitetura MVVM
 
 ## Experiência
 
 Atuei em equipes e produtos de **act digital / Banco BV, Avenue, will bank, CondoConta, Sankhya, Algar Tech e Luizalabs**, em funções de engenharia mobile, liderança técnica e arquitetura. Minha trajetória inclui migração de aplicações para Flutter, evolução de Design Systems, arquitetura modular, jornadas financeiras, observabilidade e automação de entrega.
 
-## Tecnologias
+## Tecnologias principais
 
-`Flutter` · `Dart` · `Dart 3` · `OpenTelemetry` · `OTLP` · `Datadog` · `OpenTelemetry Collector` · `Kotlin` · `Java` · `Swift / Platform Channels` · `BLoC / Cubit` · `Riverpod` · `MobX` · `GetIt` · `BDD` · `Mocktail` · `GitHub Actions` · `Fastlane` · `Firebase Crashlytics` · `Sentry`
+`Flutter` · `Dart` · `Dart 3` · `Clean Architecture` · `Server-Driven UI` · `OpenTelemetry` · `OTLP` · `Datadog` · `OpenTelemetry Collector` · `GitHub Actions` · `Fastlane`
+
+## Tecnologias complementares
+
+`BLoC/Cubit` · `Riverpod` · `MobX` · `GetIt` · `Drift` · `Firebase` · `Crashlytics` · `Sentry` · `Kotlin` · `Java` · `Swift` · `Platform Channels` · `BDD` · `Mocktail`
 
 ## Contato
 
@@ -78,4 +105,4 @@ Atuei em equipes e produtos de **act digital / Banco BV, Avenue, will bank, Cond
 
 ---
 
-<sub>Aberto a conversas sobre engenharia mobile, Flutter, arquitetura de software, observabilidade, OpenTelemetry, Datadog e Design Systems.</sub>
+<sub>Aberto a oportunidades e conversas sobre engenharia mobile, Flutter, arquitetura de software, observabilidade, SDUI e Design Systems.</sub>
