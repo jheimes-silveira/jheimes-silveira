@@ -24,8 +24,9 @@ Tenho experiência em produtos financeiros e corporativos, liderança técnica e
 - **Arquitetura:** Clean Architecture, SOLID, MVVM, modularização e monorepo/multirepo
 - **SDUI:** interfaces configuráveis e evolução de jornadas sem depender de releases frequentes do app
 - **Design Systems:** componentes reutilizáveis, tokens e padronização de interfaces
-- **Qualidade:** testes unitários, de widget e integração; code review e observabilidade
-- **Entrega:** CI/CD, GitHub Actions, Fastlane e publicação nas lojas
+- **Testes automatizados:** testes unitários, de widget e de integração; BDD e Mocktail
+- **CI/CD e publicação mobile:** GitHub Actions e Fastlane para automação de pipelines e publicação nas lojas
+- **Observabilidade:** Datadog, Firebase Crashlytics e Sentry
 
 ## Projetos em destaque
 
@@ -55,7 +56,7 @@ Atuei em equipes e produtos de **act digital / Banco BV, Avenue, will bank, Cond
 
 ## Tecnologias
 
-`Flutter` · `Dart` · `Dart 3` · `Kotlin` · `Java` · `Swift / Platform Channels` · `BLoC / Cubit` · `Riverpod` · `MobX` · `GetIt` · `Firebase` · `Datadog` · `Sentry` · `Fastlane` · `GitHub Actions`
+`Flutter` · `Dart` · `Dart 3` · `Kotlin` · `Java` · `Swift / Platform Channels` · `BLoC / Cubit` · `Riverpod` · `MobX` · `GetIt` · `BDD` · `Mocktail` · `GitHub Actions` · `Fastlane` · `Firebase` · `Crashlytics` · `Datadog` · `Sentry`
 
 ## Contato
 
