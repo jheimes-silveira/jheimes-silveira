@@ -32,6 +32,14 @@ Experiência em liderança técnica, mentoria, CI/CD, testes automatizados e int
 
 Os projetos abaixo transformam desafios comuns em demonstrações públicas verificáveis. Cada situação descreve um problema representativo que a solução ajuda a resolver, sem atribuir a projetos open source entregas ou métricas corporativas não realizadas.
 
+### [agent-spec — Desenvolvimento orientado a especificações com IA](https://github.com/jheimes-silveira/agent-spec)
+
+**Situação —** O desenvolvimento assistido por IA pode partir de requisitos ambíguos, perder contexto entre sessões e deixar critérios de validação e decisões arquiteturais implícitos.
+
+**Ação —** Desenvolvi o AgentSpec, um framework de skills, agentes especializados e regras de governança que oferece caminhos proporcionais à complexidade — conversa direta, TaskCard, miniSpec e SDD — com artefatos versionáveis e Quality Gates de QA e revisão arquitetural.
+
+**Transição —** O projeto demonstra como estruturar o desenvolvimento com agentes de IA em etapas verificáveis, mantendo critérios de aceitação, testes e decisões rastreáveis sem exigir o mesmo nível de processo para toda demanda.
+
 ### [trama_ui — Interface modular para Flutter](https://github.com/jheimes-silveira/trama_ui)
 
 **Situação —** Aplicações podem exigir interfaces consistentes, reutilizáveis e fáceis de evoluir, mesmo quando possuem jornadas diferentes e equipes independentes.
