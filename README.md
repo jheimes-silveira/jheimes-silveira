@@ -40,6 +40,14 @@ Os projetos abaixo transformam desafios comuns em demonstrações públicas veri
 
 **Transição —** O projeto demonstra como estruturar o desenvolvimento com agentes de IA em etapas verificáveis, mantendo critérios de aceitação, testes e decisões rastreáveis sem exigir o mesmo nível de processo para toda demanda.
 
+### [tagarela-rag-whatsapp — Assistente RAG para WhatsApp](https://github.com/jheimes-silveira/tagarela-rag-whatsapp)
+
+**Situação —** Assistentes de atendimento podem inventar respostas quando não encontram conteúdo suficiente ou exigir integrações comerciais apenas para demonstrar uma jornada completa.
+
+**Ação —** Desenvolvi um assistente open-source em Node.js, Fastify e Evolution API que usa pgvector no Supabase para busca RAG, embeddings locais, respostas fundamentadas por OpenRouter/Groq e transferência explícita para atendimento. O projeto inclui modo MCP opcional, memória de conversa, proteção contra replay e testes com PGlite.
+
+**Transição —** A solução demonstra uma arquitetura didática de atendimento pelo WhatsApp com degradação segura, abstenção honesta sem cobertura e zero dependência de dados reais, servindo como base para estudo, avaliação técnica e evolução para cenários produtivos.
+
 ### [trama_ui — Interface modular para Flutter](https://github.com/jheimes-silveira/trama_ui)
 
 **Situação —** Aplicações podem exigir interfaces consistentes, reutilizáveis e fáceis de evoluir, mesmo quando possuem jornadas diferentes e equipes independentes.
