@@ -2,15 +2,15 @@
 
 # Jheime Silveira
 
-### Senior Flutter Engineer | Mobile Software Architect
+### Senior/Staff Flutter Engineer | Mobile Platform Architect
 
-Mobile architect for Flutter products: modular architecture, server-driven UI, design systems, and observability.
+Flutter mobile platforms for financial products: modular architecture, server-driven UI, design systems, and observability.
 
 **Flutter e Dart · Arquitetura mobile · Server-Driven UI · Observabilidade**
 
 Uberlândia, MG, Brasil
 
-Aberto a vagas de engenharia mobile sênior, remoto ou híbrido em Uberlândia, com disponibilidade imediata.
+Aberto a oportunidades remotas no Brasil ou híbridas em Uberlândia.
 
 </div>
 
@@ -18,7 +18,9 @@ Aberto a vagas de engenharia mobile sênior, remoto ou híbrido em Uberlândia, 
 
 ## Sobre mim
 
-Engenheiro de software mobile com mais de 10 anos de experiência e mais de 8 anos em Flutter/Dart, em produtos financeiros e corporativos de alta disponibilidade. Trabalho com arquitetura modular, Clean Architecture, Server-Driven UI, design systems e observabilidade, e com liderança técnica: padrão, revisão, mentoria, CI/CD e integração Android e iOS.
+Engenheiro de software mobile com mais de 10 anos de experiência, incluindo mais de 8 anos com Flutter e Dart em produtos financeiros, de investimentos e corporativos. Trabalho com arquitetura modular, Clean Architecture, Server-Driven UI, design systems e observabilidade. Também atuo em liderança técnica, definição de padrões, revisão de código, mentoria, CI/CD e integração com Android e iOS.
+
+Minha trajetória inclui a liderança de uma migração de React Native para Flutter e a formação de um time mobile de até 13 profissionais. Busco posições Senior ou Staff em engenharia mobile Flutter, com foco em arquitetura e evolução de plataformas.
 
 ## Em destaque
 
@@ -74,9 +76,9 @@ Os repositórios abaixo ilustram o tipo de problema. Cada um prova o que está n
 
 **Status:** Demonstração pública.
 
-## Laboratório
+## Projetos secundários
 
-Explorações e pacotes fora da vitrine. O rótulo indica estudo, proposta ou pacote ainda em amadurecimento.
+Estudos, propostas e pacotes em diferentes estágios de maturidade. Os projetos em destaque acima são a melhor entrada para conhecer meu trabalho.
 
 - [storybook_ds](https://github.com/jheimes-silveira/storybook_ds): catálogo de componentes Flutter, no estilo Storybook. [pub.dev](https://pub.dev/packages/storybook_ds) · [demo](https://showroom-ds.web.app)
 - [ft_cli](https://github.com/jheimes-silveira/ft_cli): CLI para gerar estrutura de Clean Architecture em Flutter e Dart. [pub.dev](https://pub.dev/packages/ft_cli)
@@ -95,7 +97,7 @@ O detalhe de cada passagem, com entregas e competências, está no [currículo](
 - **Avenue**: Mobile Engineer · mai 2024 a dez 2025. Framework de Server-Driven UI, SDK isolado de componentes e push notifications.
 - **will bank**: Staff Engineer · set 2023 a abr 2024. Liderança de 7 desenvolvedores no Design System, Storybook e acessibilidade WCAG.
 - **CondoConta**: Tech Lead Flutter · set 2021 a ago 2023 · Florianópolis. Migração de React Native para Flutter e formação de um time de 10 a 13 pessoas.
-- **Banco BV**: Senior Flutter Developer · mar 2020 a ago 2021. Pagamentos PJ, modularização e Server-Driven UI. Contratação direta, anterior à act digital.
+- **Banco BV**: Senior Flutter Developer · mar 2020 a ago 2021. Pagamentos PJ, modularização e Server-Driven UI. Contratação direta, anterior à alocação pela act digital.
 - **Sankhya**: Mobile Developer Flutter · mai 2018 a mar 2020 · Uberlândia. ERP offline-first e transição de Android nativo para Flutter.
 - **Algar Tech**: Desenvolvedor React Native · jun 2016 a mai 2018 · Uberlândia.
 - **Luizalabs**: Desenvolvedor · jan 2014 a jun 2016 · Uberlândia. Android nativo e sistemas corporativos.
