@@ -1,16 +1,16 @@
 # Jheime Silveira
 
-**Senior Mobile Software Engineer · Flutter e Dart**
+**Senior/Staff Mobile Engineer · Flutter e Dart**
 
-Uberlândia, MG · remoto ou híbrido em Uberlândia · disponibilidade imediata
+Uberlândia, MG · remoto no Brasil ou híbrido em Uberlândia
 
 [LinkedIn](https://www.linkedin.com/in/jheimesflutter) · [GitHub](https://github.com/jheimes-silveira) · [jheimes.silveira@gmail.com](mailto:jheimes.silveira@gmail.com) · [WhatsApp](https://wa.me/5534992263418)
 
 ## Resumo
 
-Engenheiro de software mobile com mais de 10 anos de experiência e mais de 8 anos em Flutter e Dart, em produtos financeiros, de investimentos e corporativos. Atua em arquitetura modular, Clean Architecture, Server-Driven UI, design systems, CI/CD e observabilidade.
+Engenheiro de software mobile com mais de 10 anos de experiência, incluindo mais de 8 anos com Flutter e Dart em produtos financeiros, de investimentos e corporativos. Atua em arquitetura modular, Clean Architecture, Server-Driven UI, design systems, CI/CD e observabilidade.
 
-Participou da evolução de plataformas usadas por milhões de usuários. Liderou a migração de um aplicativo de React Native para Flutter e a formação de um time mobile de 10 a 13 pessoas. Busca vaga de Desenvolvedor Flutter Sênior ou Engenheiro de Software Mobile Sênior.
+Liderou uma migração de React Native para Flutter e a formação de um time mobile de até 13 profissionais. Busca posições Senior ou Staff em engenharia mobile Flutter, com foco em arquitetura e evolução de plataformas.
 
 ## Competências
 
